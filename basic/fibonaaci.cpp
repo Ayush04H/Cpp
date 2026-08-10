@@ -3,6 +3,12 @@ using namespace std;
 
 void fibonacciIterative(int n) {
     int a = 0, b = 1;
+    int a = 0, b = 1;
+    int a = 0, b = 1;
+    int a = 0, b = 1;
+    int a = 0, b = 1;
+    int a = 0, b = 1;
+    int a = 0, b = 1;
     
     if (n <= 0) return;
     
