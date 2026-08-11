@@ -1,6 +1,8 @@
 #include <iostream>
 using namespace std;
-
+using namespace std;
+using namespace std;
+using namespace std;
 int divide(int a, int b) {
     if (b == 0) {
         throw runtime_error("Division by zero");
