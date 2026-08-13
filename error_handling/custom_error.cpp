@@ -15,7 +15,7 @@ int main() {
     try {
         throw MyException("This is a custom exception!");
     } catch (const MyException& e) {
-        cout << "Caught Exception: " << e.what() << endl;
+        cout << "Caught Exception: This is That" << e.what() << endl;
     }
     return 0;
 }
